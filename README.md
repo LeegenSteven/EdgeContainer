@@ -1,6 +1,8 @@
 # EdgeStack
 
-观看手机、管理员和普通用户的带章节操作视频，或下载离线交互包，从各自的登录页体验完整流程。[手机 MP4](https://github.com/LeegenSteven/EdgeContainer/releases/download/demo-2026-11-23/edgestack-mobile.mp4) · [管理员 MP4](https://github.com/LeegenSteven/EdgeContainer/releases/download/demo-2026-11-23/edgestack-admin.mp4) · [用户 MP4](https://github.com/LeegenSteven/EdgeContainer/releases/download/demo-2026-11-23/edgestack-user.mp4) · [交互包与发布说明](https://github.com/LeegenSteven/EdgeContainer/releases/tag/demo-2026-11-23)
+12 月 1 日更新的离线交互包提供普通用户、管理员和手机入口。解压后打开 `index.html`，可以从用户提交换模申请一路体验到管理员审批、模拟设备回执和同图复测。[下载交互演示 ZIP](https://github.com/LeegenSteven/EdgeContainer/releases/download/demo-2026-12-01/edgestack-interactive.zip) · [发布说明和校验值](https://github.com/LeegenSteven/EdgeContainer/releases/tag/demo-2026-12-01)
+
+11 月 23 日录制的操作视频仍可单独观看。[手机 MP4](https://github.com/LeegenSteven/EdgeContainer/releases/download/demo-2026-11-23/edgestack-mobile.mp4) · [管理员 MP4](https://github.com/LeegenSteven/EdgeContainer/releases/download/demo-2026-11-23/edgestack-admin.mp4) · [用户 MP4](https://github.com/LeegenSteven/EdgeContainer/releases/download/demo-2026-11-23/edgestack-user.mp4)
 
 基于 Portainer CE 的端侧设备管理与用户可视化工作台，保留原有 `portainer/`、`agent/` 源码及许可证。
 
